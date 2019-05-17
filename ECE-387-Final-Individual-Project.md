@@ -6,8 +6,7 @@ The objective of this project was to create a video game that could improve the 
 </p>
 
 Development of the project: 
-
--designed environment, enemies, and player
+- designed environment, enemies, and player
 - the defined environment in Arduino by creating a char array of pixel values either 0 or 1
 - drafted code for initializing menu and environment
 - drafted code for player movement using buttons
