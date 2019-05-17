@@ -85,3 +85,6 @@ Below is the LCD display used. Due to time constraints, I could not acquire a ne
 The image below shows the full setup of the project. 
 
 ![Project Setup](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_104320.jpg)
+
+### Conclusion
+
