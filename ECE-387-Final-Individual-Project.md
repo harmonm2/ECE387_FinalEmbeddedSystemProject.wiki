@@ -39,6 +39,8 @@ As I began to develop the project, I had a vision of designing a game that is si
 
 ![Initial Game Sketch](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GameSketch.jpg)
 
+Below is a game sketch animated I created using [https://www.piskelapp.com/](Piskel) to help illustrate the desired game mechanics. 
+
 ![Game Sketch Animated](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/gameIdea.gif)
 
 <p>
