@@ -38,12 +38,13 @@ As I began to develop the project, I had a vision of designing a game that is si
 <p>
 The components used for this project can be seen below. Here is the component list for the project: 
 </p>
--
+- Super Starter Kit Uno R3 Project
+- [ADXL335 Accelerometer $14.95](https://www.adafruit.com/product/163)
 <p>
-The first is an ADXL335 Gyroscope chip that was used for the step count. 
+The first is an ADXL335 Accelerometer chip that was used for the step count. 
 </p>
 
-![ADXL335 Gyroscope Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091250.jpg)
+![ADXL335 Accelerometer Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091250.jpg)
 
 ![Ultimate GPS Breakout Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091432.jpg)
 
