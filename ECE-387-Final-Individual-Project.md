@@ -1,4 +1,4 @@
-### Demo of Project
+### Click Demo of Project
 
 [![Demo of ECE 387 Final Individual Project](http://img.youtube.com/vi/IE0jexhN3lg/0.jpg)](http://www.youtube.com/watch?v=IE0jexhN3lg)
 
