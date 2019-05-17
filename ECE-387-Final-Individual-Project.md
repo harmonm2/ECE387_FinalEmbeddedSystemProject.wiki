@@ -47,9 +47,8 @@ Component List:
 - [Super Starter Kit Uno R3 Project $35.00](https://www.amazon.com/ELEGOO-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4)
 - [ADXL335 Triple-Axis Accelerometer $14.95](https://www.adafruit.com/product/163)
 - [Adafruit Ultimate GPS Breakout $39.95](https://www.adafruit.com/product/746)
-- The ~Arduino~ and LCD are in the kit
+- The Elegoo Uno R3 and LCD are in the kit
 - Total: $89.90
-
 
 <p>
 The first is an ADXL335 Accelerometer chip that was used for the step count. 
@@ -57,11 +56,26 @@ The first is an ADXL335 Accelerometer chip that was used for the step count.
 
 ![ADXL335 Accelerometer Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091250.jpg)
 
+<p>
+Below is the GPS module for the project. This was used to verify a player was within the vicinity of the gym to play the game. Using NMEA sentences outputted by the GPS, the longitude and latitude of the chip could be obtained. 
+</p>
+
 ![Ultimate GPS Breakout Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091432.jpg)
+
+<p>
+Below are the longitude and latitude of the Miami Unversity Gym. This was used as the basis for GPS testing. The user had to be within this gym location to play the game. Testing the functionality of verifying the game location with a single place is okay for prototyping. For a developed game, the information from Google Maps can be rented to determine the longitude and latitude of various gyms.
+</p>
 
 ![Longitude and Latitude for Miami University Gym](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/gymGPSCoordinates.PNG)
 
+<p>
+Below are the two NMEA sentence results from the GPS. The GPS outputs more than two sentences normally. For the purposes of this project, only the GGA and RMC sentences are needed. 
+</p>
+
 ![NMEA Results from GPS Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GPS_Test_Results.png)
+
+<p>
+Below is the LCD display used. Due to time constraints, I could not acquire a new LCD display with a more developed library. If I had more time and money I would upgrade to a [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and [higher resolution display](https://www.adafruit.com/product/1652). The 16 x 2 LCD display really limited the creation of a fun game on the device. The current [LiquidCrystal Library](https://www.arduino.cc/en/Reference/LiquidCrystal) is limited. This is because the creatChar() method only allows for 8 special characters to be made.
 
 ![LCD Display Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091823.jpg)
 
