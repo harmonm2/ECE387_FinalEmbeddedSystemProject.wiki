@@ -35,7 +35,13 @@ As I began to develop the project, I had a vision of designing a game that is si
 
 ![Initial Game Sketch](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GameSketch.jpg)
 
-
+<p>
+The components used for this project can be seen below. Here is the component list for the project: 
+</p>
+-
+<p>
+The first is an ADXL335 Gyroscope chip that was used for the step count. 
+</p>
 
 ![ADXL335 Gyroscope Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091250.jpg)
 
