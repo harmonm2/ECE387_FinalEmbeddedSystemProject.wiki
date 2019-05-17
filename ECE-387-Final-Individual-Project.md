@@ -17,8 +17,8 @@ Development of the project:
 - created menu screen
 - start button takes you to the game screen
 - discovered multiple limitations with the LCD
---can only define eight specialized characters
-		--- consequently, the obstacles I designed could not be added in the game
+  -can only define eight specialized characters
+        - consequently, the obstacles I designed could not be added in the game
 	- [2] the LiquidCrystal library is very basic
 		- this led to problems implementing a redraw function into the game
 			- the problem appeared when changing from one specialized character frame to the next
