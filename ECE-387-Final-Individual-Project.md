@@ -42,6 +42,7 @@ As I began to develop the project, I had a vision of designing a game that is si
 <p>
 The components used for this project can be seen below. Here is the component list for the project: 
 </p>
+
 Component List:
 - Super Starter Kit Uno R3 Project
 -
