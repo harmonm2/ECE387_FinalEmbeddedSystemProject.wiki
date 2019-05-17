@@ -45,7 +45,10 @@ The components used for this project can be seen below. Here is the component li
 
 Component List:
 - [Super Starter Kit Uno R3 Project $35.00](https://www.amazon.com/ELEGOO-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4)
--
+- [ADXL335 Triple-Axis Accelerometer $14.95](https://www.adafruit.com/product/163)
+- [Adafruit Ultimate GPS Breakout $39.95](https://www.adafruit.com/product/746)
+- The ~Arduino~ and LCD are in the kit
+- Total: $89.90
 
 
 <p>
