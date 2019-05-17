@@ -39,6 +39,8 @@ As I began to develop the project, I had a vision of designing a game that is si
 
 ![Initial Game Sketch](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GameSketch.jpg)
 
+![Game Sketch Animated](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/gameIdea.gif)
+
 <p>
 The components used for this project can be seen below. Here is the component list for the project: 
 </p>
