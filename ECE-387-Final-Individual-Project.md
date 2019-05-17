@@ -74,9 +74,10 @@ Below are the two NMEA sentence results from the GPS. The GPS outputs more than 
 
 ![NMEA Results from GPS Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GPS_Test_Results.png)
 
-markdown:
-Below is the LCD display used. Due to time constraints, I could not acquire a new LCD display with a more developed library. If I had more time and money I would upgrade to a [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and [higher resolution display](https://www.adafruit.com/product/1652). The 16 x 2 LCD display really limited the creation of a fun game on the device. The current [LiquidCrystal Library](https://www.arduino.cc/en/Reference/LiquidCrystal) is limited. This is because the creatChar() method only allows for 8 special characters to be made.
+Below is the LCD display used. Due to time constraints, I could not acquire a new LCD display with a more developed library. If I had more time and money I would upgrade to a [Raspberry Pi](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and [higher resolution display](https://www.adafruit.com/product/1652). The 16 x 2 LCD display really limited the creation of a fun game on the device. The current [LiquidCrystal Library](https://www.arduino.cc/en/Reference/LiquidCrystal) is limited. This is because the creatChar() method only allows for 8 special characters to be made. Originally, I have created a total of 32 frames for the environment. This was only the start of limitations. After, reducing the environment to 6 frames, I had to eliminate the background completely. The LiquidCrystal library does not allow for easy single pixel changes. Thus, a new implementation of the library would be needed. However, this was a big challenge and I was not able to complete it. I used the setCursor() method with the Joystick module to redraw frames.
 
 ![LCD Display Chip](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_091823.jpg)
+
+The image below shows the full setup of the project. 
 
 ![Project Setup](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/IMG_20190516_104320.jpg)
