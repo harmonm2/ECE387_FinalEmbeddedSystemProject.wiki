@@ -17,9 +17,9 @@ Development of the project:
 - created menu screen
 - start button takes you to the game screen
 - discovered multiple limitations with the LCD
-  -can only define eight specialized characters
+        -can only define eight specialized characters
         - consequently, the obstacles I designed could not be added in the game
-	- [2] the LiquidCrystal library is very basic
+	- the LiquidCrystal library is very basic
 		- this led to problems implementing a redraw function into the game
 			- the problem appeared when changing from one specialized character frame to the next
 			- consequently, the background of the game was removed and then use the setCursor method to move the circle around with Joystick
@@ -27,7 +27,7 @@ Development of the project:
 	- const double gymLatitude = 39.502752;
 	- const double gymLongitude = -84.737871;
 - discovered limitations with the GPS
-	- [1] need to be outside to get a "fix" / long, lat coordinates
+	- need to be outside to get a "fix" / long, lat coordinates
 
 # Main
 
