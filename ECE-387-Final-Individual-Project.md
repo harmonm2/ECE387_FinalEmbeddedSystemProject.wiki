@@ -88,3 +88,4 @@ The image below shows the full setup of the project.
 
 ### Conclusion
 
+In conclusion, I was able to complete the main functionality of the project. However, the 16 x 2 LCD created unseen limitations that hindered the development of the original game idea. The GPS module was used to check where the user's location is to only play within the gym area. A pedometer was added to create a step count currency for playing the game. A joystick module was used to control the dot. The project has room for development once higher quality materials are acquired.
