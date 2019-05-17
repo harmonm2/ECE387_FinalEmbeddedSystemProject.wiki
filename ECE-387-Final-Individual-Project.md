@@ -2,7 +2,7 @@
 
 [![Demo of ECE 387 Final Individual Project](http://img.youtube.com/vi/IE0jexhN3lg/0.jpg)](http://www.youtube.com/watch?v=IE0jexhN3lg)
 
-# The Creation of a Retro Arcade Game on Arduino Utilizing Pedometer and GPS Modules
+# The Creation of a Retro Arcade Game on Arduino Utilizing Accelerometer and GPS Modules
 
 ### Introduction
 <p>
@@ -33,8 +33,9 @@ Development of the project:
 - discovered limitations with the GPS
 	- need to be outside to get a "fix" / long, lat coordinates
 
-# Main
+### Main
 
+## Game Development
 As I began to develop the project, I had a vision of designing a game that is similar to a retro shooter like Space Invaders. However, I wanted the game to have a western theme. Below, is the original game design with a designed background, boss, player, and enemies. This would later be shown to be difficult to implement. 
 
 ![Initial Game Sketch](https://github.com/harmonm2/ECE387_FinalEmbeddedSystemProject/blob/master/GameSketch.jpg)
@@ -53,6 +54,8 @@ Component List:
 - [Adafruit Ultimate GPS Breakout $39.95](https://www.adafruit.com/product/746)
 - The Elegoo Uno R3 and LCD are in the kit
 - Total: $89.90
+
+## Accelerometer
 
 <p>
 The first is an ADXL335 Accelerometer chip that was used for the step count. 
