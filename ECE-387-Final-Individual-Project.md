@@ -44,7 +44,7 @@ The components used for this project can be seen below. Here is the component li
 </p>
 
 Component List:
-- Super Starter Kit Uno R3 Project
+- [Super Starter Kit Uno R3 Project $35.00](https://www.amazon.com/ELEGOO-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4)
 -
 
 
