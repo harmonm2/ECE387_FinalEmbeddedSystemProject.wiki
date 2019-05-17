@@ -5,22 +5,20 @@
 The objective of this project was to create a video game that could improve the gym environment. This led to the proposal of a video game that requires a user to be in the gym to play the game and gain steps. A single step in the game counts as one step in the real world. The project was completed using a modular method of design, where each part was individually tested and then merged into a cohesive whole. The desire to build this device was based on the lack of motivation some people have towards going to the gym. A typical psychological rule is that adding a good habit with another habit bundles the two habit together. A trend in the modern world is higher uses of mobile phones for gaming. By creating a game that must be played at the gym, the habit of going to the gym can be bundled with the joy of playing videogames. This could help reduce health risks associated with lack of activity.
 </p>
 
-Development of the project 
+Development of the project: 
 -designed environment, enemies, and player
 - the defined environment in Arduino by creating a char array of pixel values either 0 or 1
 - drafted code for initializing menu and environment
 - drafted code for player movement using buttons
 - created a separate module to test the GPS 
 -  created a separate module to test the Pedometer
-
-Day 2
 - created a separate module to test the Joystick
 - wired all connections, used modules to test the functionality of all parts
 - created menu screen
 - start button takes you to the game screen
 - discovered multiple limitations with the LCD
-	- [1] can only define eight specialized characters
-		- consequently, the obstacles I designed could not be added in the game
+--can only define eight specialized characters
+		--- consequently, the obstacles I designed could not be added in the game
 	- [2] the LiquidCrystal library is very basic
 		- this led to problems implementing a redraw function into the game
 			- the problem appeared when changing from one specialized character frame to the next
